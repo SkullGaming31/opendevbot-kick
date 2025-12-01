@@ -1,0 +1,47 @@
+[
+  {
+    "subscription_id": "01KBDS00E9GF4BKB89SMDVW4DK",
+    "name": "chat.message.sent",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00EMMZM98H7AWMT6RQ6S",
+    "name": "channel.followed",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00EXM23A6W16MQAK4A47",
+    "name": "channel.subscription.renewal",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00F7B2YSVQMX13JVMCCJ",
+    "name": "channel.subscription.gifts",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00FHG5W8WG8S64E7D3M4",
+    "name": "channel.subscription.new",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00FVA0GPQES5E2JN2JAS",
+    "name": "livestream.status.updated",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00G4J2DZKAQWKBQNGPAX",
+    "name": "livestream.metadata.updated",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00GE9R38SY1TP1YDBGN3",
+    "name": "moderation.banned",
+    "version": 1
+  },
+  {
+    "subscription_id": "01KBDS00GRDBH6F2G3XJ773587",
+    "name": "kicks.gifted",
+    "version": 1
+  }
+]

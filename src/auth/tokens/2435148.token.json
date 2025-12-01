@@ -1,0 +1,10 @@
+{
+  "token": {
+    "access_token": "ZJHLMGQ1YJITYZMYMC0ZYTVLLTLJOGITZGIWNWFIODQXZTJJ",
+    "expires_in": 7200,
+    "refresh_token": "MJQ4ZME1NDUTNTGWNC01ZTDHLTLKYMYTMDKXNDAZMWQ2MZBJ",
+    "scope": "user:read channel:read channel:write chat:write events:subscribe moderation:ban kicks:read",
+    "token_type": "Bearer"
+  },
+  "savedAt": "2025-12-01T19:28:23.044Z"
+}
